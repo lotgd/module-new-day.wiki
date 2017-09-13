@@ -1,8 +1,6 @@
-# Events
+**LotGD\Module\NewDay\Module::HookBeforeNewDay**
 
-## LotGD\Module\NewDay\Module::HookBeforeNewDay
-
-Catch this hook to redirect the user to a page before the new day actually happens, using the redirect context field.
+ Catch this hook to redirect the user to a page before the new day actually happens, using the redirect context field.
 An example for this is found in LotGD\Module\Gender, where the user is prompted with gender selection before the new day happens:
 
 ```php
